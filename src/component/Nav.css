@@ -6,15 +6,24 @@
     top: 0;
     left: 0;
     z-index: 1000;
-    padding: 1rem;
-    border-radius: 15px; /* Curved corners */
+    padding: 1rem 2rem; /* Reduced padding on sides */
+    border-radius: 0; /* Remove rounded corners for cleaner look */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); /* Add subtle shadow */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px; /* Limit maximum width */
+    margin: 0 auto; /* Center the navbar */
 }
 
 .nav-link {
     color: white;
-    transition: transform 0.2s;
+    transition: transform 0.2s ease;
+    margin: 0 1rem;
+    font-weight: 500;
 }
 
 .nav-link:hover {
-    transform: scale(1.1);
+    transform: scale(1.05);
+    color: #007bff; /* Blue hover color for better contrast */
 }

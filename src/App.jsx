@@ -18,13 +18,13 @@ function App(){
      <div className="">
      <Nav />
      <Routes>
+        <Route path="/" element={<Hero />} />
         <Route path='/Projects' element={<Projects />} />
         <Route path='/Achieve' element={<Achieve />} />
         <Route path='/Council' element={<Council />} />
         <Route path='/Gallery' element={<Gallery />} />
         <Route path='/Learn' element={<Learn />} />
      </Routes>
-     <Hero />
      {/* Footer */}
      <footer
        className="w-full mt-10 px-4 text-white font-mono"
