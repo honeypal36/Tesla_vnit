@@ -13,14 +13,14 @@
   }  
   
   .modal-content {  
-    background-color: #ffffff; /* White background for text visibility */  
+    background-color: #1a1a1a; /* Dark background to match theme */  
     padding: 20px;  
     border-radius: 8px;  
     width: 90%; /* Increased width for better layout */  
     max-width: 600px;  
     position: relative;  
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Shadow for depth */  
-    color: #333; /* Dark text color */  
+    color: #fff; /* Light text color for dark theme */  
   }  
   
   .close {  
@@ -29,17 +29,17 @@
     right: 15px;  
     cursor: pointer;  
     font-size: 20px;  
-    color: #ba2828; /* Red color for close button */  
+    color: #4BA6F0; /* Blue color for close button */  
   }  
   
   h2 {  
     margin-bottom: 15px; /* Space below title */  
-    color: #007bff; /* Blue color for headings */  
+    color: #4BA6F0; /* Updated blue color for headings */  
   }  
   
   h3 {  
     margin-top: 20px; /* Space above subheadings */  
-    color: #0056b3; /* Darker blue for subheadings */  
+    color: #2C5EBF; /* Darker accent blue for subheadings */  
   }  
   
   .project-images {  

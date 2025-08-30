@@ -42,12 +42,12 @@ h1 {
 
 .project-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(75, 166, 240, 0.2);
 }
 
 .project-title {
   font-size: 1.5rem;
-  color: #00ffff;
+  color: #4BA6F0;
   margin-bottom: 10px;
 }
 

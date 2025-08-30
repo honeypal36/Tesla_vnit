@@ -11,7 +11,7 @@ function Nav() {
 
   return (
     <nav className='navbar py-7 px-10 text-white flex items-center justify-between bg-black'>
-      <h1 className='text-2xl'>Tesla</h1> {/* Removed Tesla icon */}
+      <h1 className='text-3xl font-bold tracking-wider'>Tesla</h1>
 
       {/* Hamburger Menu Icon */}
       <button

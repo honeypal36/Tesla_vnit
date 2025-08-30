@@ -5,19 +5,19 @@
   padding: 30px;
   margin: 20px;
   color: #fff;
-  box-shadow: 0 0 25px rgba(0, 255, 255, 0.05);
+  box-shadow: 0 0 25px rgba(75, 166, 240, 0.05);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   position: relative;
 }
 
 .project-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+  box-shadow: 0 0 30px rgba(75, 166, 240, 0.3);
 }
 
 .project-title {
   font-size: 2rem;
-  color: #00ffff;
+  color: #4BA6F0;
   margin-bottom: 10px;
   font-weight: 600;
 }
@@ -71,13 +71,13 @@
   cursor: pointer;
   transition: all 0.3s ease;
   color: white;
-  background: linear-gradient(to right, #00c6ff, #0072ff);
-  box-shadow: 0 4px 10px rgba(0, 255, 255, 0.3);
+  background: linear-gradient(to right, #4BA6F0, #2C5EBF);
+  box-shadow: 0 4px 10px rgba(75, 166, 240, 0.2);
 }
 
 .button:hover {
   transform: translateY(-2px);
-  background: linear-gradient(to right, #0072ff, #00c6ff);
+  background: linear-gradient(to right, #2C5EBF, #4BA6F0);
 }
 
 .know-more {
